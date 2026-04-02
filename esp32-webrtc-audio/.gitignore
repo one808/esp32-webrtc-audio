@@ -1,0 +1,6 @@
+*.o
+*.a
+test_runner
+.pio/
+.vscode/
+build/
